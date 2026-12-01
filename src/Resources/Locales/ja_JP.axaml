@@ -92,6 +92,7 @@
   <x:String x:Key="Text.BranchCM.SwitchToWorktree" xml:space="preserve">${0}$ に切り替え (作業ツリー)<!--Switch to ${0}$ (worktree)--></x:String>
   <x:String x:Key="Text.BranchCM.Tracking" xml:space="preserve">追跡するブランチを設定...<!--Set Tracking Branch...--></x:String>
   <x:String x:Key="Text.BranchCM.Unpin" xml:space="preserve">${0}$ のピン留めを外す<!--Unpin ${0}$--></x:String>
+  <x:String x:Key="Text.BranchCM.UnsetUpstream" xml:space="preserve">上流の ${0}$ を解除<!--Unset upstream ${0}$--></x:String>
   <x:String x:Key="Text.BranchTree.Ahead" xml:space="preserve">ローカルに {0} コミット済み<!--{0} commit(s) ahead--></x:String>
   <x:String x:Key="Text.BranchTree.AheadBehind" xml:space="preserve">ローカルに {0} コミット済み、リモートに {1} コミットあり<!--{0} commit(s) ahead, {1} commit(s) behind--></x:String>
   <x:String x:Key="Text.BranchTree.Behind" xml:space="preserve">リモートに {0} コミットあり<!--{0} commit(s) behind--></x:String>
