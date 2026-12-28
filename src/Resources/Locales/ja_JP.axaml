@@ -459,7 +459,7 @@
   <x:String x:Key="Text.Fetch.NoTags" xml:space="preserve">タグなしでフェッチ<!--Fetch without tags--></x:String>
   <x:String x:Key="Text.Fetch.Remote" xml:space="preserve">リモート:<!--Remote:--></x:String>
   <x:String x:Key="Text.Fetch.Title" xml:space="preserve">リモートの変更をフェッチ<!--Fetch Remote Changes--></x:String>
-  <x:String x:Key="Text.Fetch.Unshallow" xml:space="preserve">完全な履歴をフェッチ (--unshallow)<!--Fetch full history (unshallow)--></x:String>
+  <x:String x:Key="Text.Fetch.Unshallow" xml:space="preserve">完全な履歴をフェッチ (アンシャロウ化)<!--Fetch full history (unshallow)--></x:String>
   <x:String x:Key="Text.File.Binary" xml:space="preserve">バイナリファイル<!--BINARY FILE--></x:String>
   <x:String x:Key="Text.File.HexViewer" xml:space="preserve">バイナリビューアー<!--HEX VIEWER--></x:String>
   <x:String x:Key="Text.File.HexViewer.GotoAddress" xml:space="preserve">アドレスに移動...<!--Go to address...--></x:String>
